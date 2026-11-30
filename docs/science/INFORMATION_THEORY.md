@@ -1,0 +1,2 @@
+# Information theory
+For discrete outcomes with probabilities p_i, self-information is -log2(p_i), and Shannon entropy is its expectation. Bits are the unit with base 2. Entropy depends on the distribution, not the correctness or meaning of an outcome. A uniform distribution maximizes entropy for fixed finite support. Deterministic distributions have zero entropy. Distinguish source entropy, conditional entropy and mutual information; the initial lab implements only binary entropy. Other quantities are study topics, not implemented features.

@@ -17,3 +17,6 @@
 | Gobierno y arquitectura | Documentación de diseño en este lote |
 
 Estados permitidos: diseñado, scaffolding, implementado, probado, aprobado. Un estado no implica automáticamente el siguiente.
+
+## Scientific extension — 30-11-2026
+Approved design and documentation; mathematics and React files are scaffolding only; no implemented lab, tests executed, calibration, or research results. Dedication published. No existing software module removed.

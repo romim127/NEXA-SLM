@@ -27,3 +27,7 @@ flowchart TD
  O --> H[Historial opt-in]
 ```
 La inferencia no tiene acceso a shell ni red obligatoria. La base de conocimiento aporta evidencia, no instrucciones ejecutables. El motor determinista puede resolver sin SLM. Cada etapa conserva identificador de petición, versión de catálogo/modelo y estado de error; historial no guarda datos por defecto. Las comparaciones mantienen alcance y dependencias por tecnología.
+
+## Separate scientific flows
+Educational: slider → binary distribution → pure entropy calculation → graph, labels and explanation. No API or model call.
+Experimental: intent hypotheses → probability validation → calibrated distribution (when available) → entropy report → evaluation. No automatic production gate; invalid distributions abstain. See ../science/EXPERIMENTAL_METHODOLOGY.md.

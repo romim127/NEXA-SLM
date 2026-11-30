@@ -37,3 +37,6 @@ Contratos de diseño, pendientes de implementación y pruebas.
 Campos objetivo: schema_version, operation_id, domain, keywords/spans, parameters tipados, constraints, target, environment, ambiguities, evidence. El contrato dataclass actual es preliminar.
 ## Resultado
 Por implementación: lenguaje, tecnología, versión/entorno, compatibilidad, dependencias, alcance, snippet, explicación por token, referencias, estados de sintaxis/semántica/seguridad y errores. UNKNOWN y UNSUPPORTED no deben producir código inventado. NOT_RUN nunca equivale a PASS.
+
+## Scientific extension
+`backend/app/mathematics/` implements proposed probability and entropy contracts; `frontend/src/features/entropy_lab/` is an independent offline educational visualization. Research outputs are separate from production decisions. See ../science/MATHEMATICAL_MODEL.md and ../science/SHANNON_ENTROPY_LAB.md for the complete submodule contracts.

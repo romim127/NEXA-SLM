@@ -11,3 +11,5 @@
 | AD-008 | Python/FastAPI local, React/TS/Vite, JSON/YAML, SQLite inicial, PostgreSQL posterior, adaptadores Rust futuros | Propuesta técnica de trabajo; ratificación de detalles pendiente |
 | AD-009 | llama.cpp/Ollama, Qwen/Gemma, GGUF y perfiles de hardware | Candidatos; selección pendiente de pruebas |
 | AD-010 | Versiones, licencias de modelos, esquema IR definitivo, aislamiento de compiladores, instaladores | Pendiente de decisión y validación |
+| AD-011 | SEMCODER scientific extension, approved Shannon Entropy Lab UX, complete proposed mathematics/frontend/research/science tree and Shannon dedication | Aprobada 30-11-2026 |
+| AD-012 | Experimental entropy-based intent uncertainty; production thresholds and calibration method | Investigación aprobada; decisiones de producción pendientes |

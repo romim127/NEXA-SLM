@@ -57,3 +57,17 @@ Never invent unsupported equivalents or execute generated code automatically. Th
 
 <p align="center"><em>AI assists. Human verifies. Human decides.</em></p>
 <p align="center"><strong>THERE IS NO FINAL VERSION. THERE IS ONLY EVOLUTION.</strong></p>
+
+## SEMCODER — Scientific foundations
+*From semantic entropy to executable meaning.*
+
+- [Shannon Entropy Lab — approved interactive design](docs/science/SHANNON_ENTROPY_LAB.md)
+- [Scientific foundations](docs/science/SCIENTIFIC_FOUNDATIONS.md)
+- [Mathematical model](docs/science/MATHEMATICAL_MODEL.md)
+- [Experimental methodology](docs/science/EXPERIMENTAL_METHODOLOGY.md)
+
+[In memory of Claude Elwood Shannon (1916–2001)](docs/science/DEDICATION.md), whose imagination transformed information into a science and opened the path toward the digital world.
+
+*His ideas remind us that every technological revolution begins with a human question.*
+
+Scientific extension: approved architecture and scaffolding, implementation and evaluation pending.

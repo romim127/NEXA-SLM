@@ -22,3 +22,6 @@ Herramienta de ayuda al desarrollador, no IDE ni traductor mecánico de código.
 [Árbol completo](PROJECT_TREE.md) · [Contratos](MODULE_CONTRACTS.md) · [Flujo](DATA_FLOW.md) · [Requisitos funcionales](../requirements/FUNCTIONAL_REQUIREMENTS.md) · [Política local](../governance/LOCAL_FIRST_AI_POLICY.md) · [Seguridad](../security/THREAT_MODEL.md).
 ## Decisiones abiertas
 Versiones exactas de stack, modelo y cuantización, licencias, perfiles RAM y latencia, esquema IR definitivo, interfaz de ScriptGuard y mecanismo de aislamiento. No son aprobaciones implícitas.
+
+## Scientific extension — SEMCODER
+Approved Shannon Entropy Lab (local pedagogical frontend) and experimental Intent Entropy Engine (backend mathematics). See [scientific foundations](../science/SCIENTIFIC_FOUNDATIONS.md), [lab specification](../science/SHANNON_ENTROPY_LAB.md) and [mathematical contracts](../science/MATHEMATICAL_MODEL.md). All previous modules remain. No production uncertainty gate until calibrated and approved.

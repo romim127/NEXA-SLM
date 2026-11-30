@@ -14,3 +14,6 @@ Arquitectura completa desde el minuto cero; implementación por etapas.
 | 09 | Dataset y LoRA/QLoRA | Evaluación reproducible |
 | 10 | Persistencia y distribución | Pruebas multiplataforma, privacidad, release |
 Cada gate requiere evidencia; no se declara fase aprobada por silencio. Véanse IMPLEMENTATION_STATUS.md y PENDING_TASKS.md.
+
+## Scientific extension workstream
+SCI-00 approved design and complete scaffold; SCI-01 mathematical contracts and unit tests; SCI-02 interactive offline lab preserving approved UX; SCI-03 hypothesis distributions and benchmark methodology; SCI-04 calibration, held-out evaluation and human review before any production integration. Does not replace phases 00–10.

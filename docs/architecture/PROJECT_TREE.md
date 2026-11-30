@@ -1,5 +1,5 @@
 # Árbol completo versionado
-Snapshot de la estructura publicada más este lote documental; incluye archivos de inicialización y recursos, sin abreviar rutas. Los archivos futuros se identifican en PENDING_TASKS.md y no se presentan como existentes.
+Snapshot de la estructura publicada más extensión científica aprobada. Incluye todos los archivos, scaffolding y recursos; no implica implementación.
 
 ```text
 NEXA-SLM/
@@ -16,6 +16,7 @@ NEXA-SLM/
 │   │   └── .gitkeep
 │   ├── logos/
 │   │   ├── .gitkeep
+│   │   ├── NEXA-SLM_ Inteligencia Neón Futurista (1).png
 │   │   ├── a_sleek_neon_tech_banner_identical_to_the_given_la.png
 │   │   └── nexa-banner.jpg
 │   └── references/
@@ -56,6 +57,15 @@ NEXA-SLM/
 │   │   ├── ir/
 │   │   │   ├── __init__.py
 │   │   │   └── models.py
+│   │   ├── mathematics/
+│   │   │   ├── __init__.py
+│   │   │   ├── calibration.py
+│   │   │   ├── distributions.py
+│   │   │   ├── entropy.py
+│   │   │   ├── intent_entropy.py
+│   │   │   ├── normalization.py
+│   │   │   ├── probability.py
+│   │   │   └── uncertainty.py
 │   │   ├── nlp/
 │   │   │   └── __init__.py
 │   │   ├── registry/
@@ -76,7 +86,15 @@ NEXA-SLM/
 │       ├── integration/
 │       │   └── .gitkeep
 │       └── unit/
-│           └── .gitkeep
+│           ├── .gitkeep
+│           └── mathematics/
+│               ├── test_calibration.py
+│               ├── test_distributions.py
+│               ├── test_entropy.py
+│               ├── test_intent_entropy.py
+│               ├── test_normalization.py
+│               ├── test_probability.py
+│               └── test_uncertainty.py
 ├── config/
 │   ├── .gitkeep
 │   ├── models.yaml
@@ -112,6 +130,17 @@ NEXA-SLM/
 │   │   ├── FUNCTIONAL_REQUIREMENTS.md
 │   │   ├── NON_FUNCTIONAL_REQUIREMENTS.md
 │   │   └── REQUIREMENTS_TRACEABILITY.md
+│   ├── science/
+│   │   ├── CLAUDE_SHANNON.md
+│   │   ├── DEDICATION.md
+│   │   ├── EXPERIMENTAL_METHODOLOGY.md
+│   │   ├── INFORMATION_THEORY.md
+│   │   ├── MATHEMATICAL_MODEL.md
+│   │   ├── SCIENTIFIC_FOUNDATIONS.md
+│   │   ├── SCIENTIFIC_REFERENCES.md
+│   │   ├── SEMANTIC_UNCERTAINTY.md
+│   │   ├── SHANNON_ENTROPY.md
+│   │   └── SHANNON_ENTROPY_LAB.md
 │   ├── security/
 │   │   ├── .gitkeep
 │   │   └── THREAT_MODEL.md
@@ -128,6 +157,23 @@ NEXA-SLM/
 │       │   └── .gitkeep
 │       ├── features/
 │       │   ├── .gitkeep
+│       │   ├── entropy_lab/
+│       │   │   ├── ShannonEntropyLab.tsx
+│       │   │   ├── components/
+│       │   │   │   ├── DistributionBar.tsx
+│       │   │   │   ├── EntropyChart.tsx
+│       │   │   │   ├── EntropyExplanation.tsx
+│       │   │   │   ├── EntropyFormula.tsx
+│       │   │   │   ├── EntropyResult.tsx
+│       │   │   │   └── ProbabilitySlider.tsx
+│       │   │   ├── hooks/
+│       │   │   │   └── useEntropy.ts
+│       │   │   ├── index.ts
+│       │   │   ├── tests/
+│       │   │   │   └── entropy.test.ts
+│       │   │   ├── types.ts
+│       │   │   └── utils/
+│       │   │       └── entropy.ts
 │       │   ├── equivalences/
 │       │   │   └── .gitkeep
 │       │   ├── explanation/
@@ -208,7 +254,9 @@ NEXA-SLM/
 │       └── .gitkeep
 └── training/
     ├── benchmarks/
-    │   └── .gitkeep
+    │   ├── .gitkeep
+    │   └── uncertainty/
+    │       └── .gitkeep
     ├── datasets/
     │   ├── curated/
     │   │   └── .gitkeep
@@ -219,9 +267,13 @@ NEXA-SLM/
     │   └── validated/
     │       └── .gitkeep
     ├── evaluation/
-    │   └── .gitkeep
+    │   ├── .gitkeep
+    │   └── entropy/
+    │       └── .gitkeep
     ├── experiments/
-    │   └── .gitkeep
+    │   ├── .gitkeep
+    │   └── semantic_entropy/
+    │       └── .gitkeep
     ├── fine_tuning/
     │   └── .gitkeep
     └── lora/

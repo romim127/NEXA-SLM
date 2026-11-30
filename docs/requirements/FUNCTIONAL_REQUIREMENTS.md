@@ -31,3 +31,6 @@ Python, JavaScript, TypeScript, C, C++, Rust, Java, Go, C#; HTML, CSS y React; F
 - Botón centrado que cambia color al presionar: distinguir estado temporal CSS :active de persistente mediante eventos/estado.
 - Sumar enteros y comprobar paridad: comparar sintaxis y tipos, explicar desbordamiento y diferencias semánticas.
 - Rust fn sumar(a: i32, b: i32) -> i32 { a + b }: explicar fn, identificador, parámetros, dos puntos, coma, i32, flecha, llaves, operador y expresión final.
+
+## Scientific extension
+SEL-001 through SEL-010 are approved and specified individually in [SHANNON_ENTROPY_LAB.md](../science/SHANNON_ENTROPY_LAB.md). Intent Entropy Engine is a separate experimental capability; no automatic decision based on entropy alone.

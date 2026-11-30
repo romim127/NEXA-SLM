@@ -14,3 +14,11 @@
 - [ ] CI multiplataforma, pruebas de regresión, offline y seguridad.
 - [ ] Incorporar nuevo banner NEXA-SLM con nombre correcto; no sustituir imagen sin archivo verificado.
 - [ ] Actualizar referencias históricas a la denominación anterior sin perder trazabilidad.
+
+## SEMCODER scientific workstream
+- [ ] Implement seven mathematics modules and seven corresponding test files.
+- [ ] Implement approved Shannon Entropy Lab with all six components, hook, utility, types, tests and entrypoints.
+- [ ] Verify numerical fixtures, keyboard accessibility and offline behavior.
+- [ ] Curate hypotheses, benchmark probabilities, evaluate calibration and selective risk.
+- [ ] Review historical primary sources and validate scientific claims.
+- [ ] Obtain approval before enabling production uncertainty thresholds.
